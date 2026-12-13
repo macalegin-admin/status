@@ -4,16 +4,16 @@
     "url": "https://www.macaleginelectronics.com",
     "icon": "https://www.macaleginelectronics.com/favicon.ico",
     "slug": "website-www-macaleginelectronics-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.75%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.56%",
+    "uptimeMonth": "97.21%",
     "uptimeYear": "99.45%",
     "time": 369,
     "timeDay": 300,
-    "timeWeek": 454,
-    "timeMonth": 323,
+    "timeWeek": 517,
+    "timeMonth": 335,
     "timeYear": 369,
     "dailyMinutesDown": {
       "2026-03-02": 39,
@@ -36,7 +36,8 @@
       "2026-11-21": 217,
       "2026-11-20": 230,
       "2026-11-22": 95,
-      "2026-11-23": 446
+      "2026-11-23": 446,
+      "2026-12-13": 0
     }
   },
   {
@@ -52,8 +53,8 @@
     "uptimeYear": "98.70%",
     "time": 347,
     "timeDay": 333,
-    "timeWeek": 368,
-    "timeMonth": 439,
+    "timeWeek": 359,
+    "timeMonth": 435,
     "timeYear": 372,
     "dailyMinutesDown": {
       "2025-12-18": 926,
@@ -82,9 +83,9 @@
     "uptimeYear": "99.14%",
     "time": 318,
     "timeDay": 230,
-    "timeWeek": 239,
-    "timeMonth": 266,
-    "timeYear": 328,
+    "timeWeek": 237,
+    "timeMonth": 264,
+    "timeYear": 329,
     "dailyMinutesDown": {
       "2025-12-18": 926,
       "2025-12-17": 201,
@@ -112,7 +113,7 @@
     "uptimeYear": "96.77%",
     "time": 429,
     "timeDay": 167,
-    "timeWeek": 184,
+    "timeWeek": 185,
     "timeMonth": 227,
     "timeYear": 402,
     "dailyMinutesDown": {
