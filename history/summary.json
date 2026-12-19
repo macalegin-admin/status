@@ -4,16 +4,16 @@
     "url": "https://www.macaleginelectronics.com",
     "icon": "https://www.macaleginelectronics.com/favicon.ico",
     "slug": "website-www-macaleginelectronics-com",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "85.60%",
-    "uptimeWeek": "96.23%",
-    "uptimeMonth": "96.88%",
-    "uptimeYear": "99.38%",
+    "status": "up",
+    "uptime": "99.72%",
+    "uptimeDay": "78.61%",
+    "uptimeWeek": "94.62%",
+    "uptimeMonth": "96.51%",
+    "uptimeYear": "99.35%",
     "time": 377,
-    "timeDay": 161,
-    "timeWeek": 326,
-    "timeMonth": 350,
+    "timeDay": 293,
+    "timeWeek": 336,
+    "timeMonth": 352,
     "timeYear": 368,
     "dailyMinutesDown": {
       "2026-03-02": 39,
@@ -38,7 +38,8 @@
       "2026-11-22": 95,
       "2026-11-23": 446,
       "2026-12-13": 173,
-      "2026-12-18": 207
+      "2026-12-18": 207,
+      "2026-12-19": 162
     }
   },
   {
