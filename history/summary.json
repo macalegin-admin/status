@@ -6,14 +6,14 @@
     "slug": "website-www-macaleginelectronics-com",
     "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "88.38%",
-    "uptimeWeek": "96.73%",
-    "uptimeMonth": "98.38%",
-    "uptimeYear": "99.31%",
+    "uptimeDay": "81.19%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "99.29%",
     "time": 373,
     "timeDay": 100,
     "timeWeek": 364,
-    "timeMonth": 354,
+    "timeMonth": 360,
     "timeYear": 369,
     "dailyMinutesDown": {
       "2026-03-02": 39,
@@ -40,7 +40,7 @@
       "2026-12-13": 173,
       "2026-12-18": 207,
       "2026-12-19": 162,
-      "2026-12-26": 163,
+      "2026-12-26": 267,
       "2026-12-25": 4
     }
   },
@@ -114,7 +114,7 @@
     "time": 420,
     "timeDay": 215,
     "timeWeek": 199,
-    "timeMonth": 223,
+    "timeMonth": 222,
     "timeYear": 389,
     "dailyMinutesDown": {
       "2026-01-19": 1107,
